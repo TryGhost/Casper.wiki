@@ -1,5 +1,5 @@
 # Casper
-![Casper](http://harpjs.com/blog/images/harp-weekly-hb-casper.png)
+![Casper](https://user-images.githubusercontent.com/120485/27221326-1e31d326-5280-11e7-866d-82d550a7683b.jpg)
 The default theme for [Ghost](http://github.com/tryghost/ghost/).
 
 To download, visit the [releases](https://github.com/TryGhost/Casper/releases) page.
